@@ -1,5 +1,3 @@
-# krisha
-it is advanced python project that check password strength as well as total cracking time with user-friendly interface.
 🔐 Krisha Advanced Password Strength Checker – Secure Smarter, Code Sharper
 Krisha-Advanced-Password-Strength-Checker is a robust C++ project designed to evaluate the strength of user passwords with precision and intelligence. It goes beyond basic length checks, analyzing character diversity, entropy, and vulnerability patterns to help users create truly secure passwords. This tool is ideal for developers, cybersecurity learners, and system designers who want to integrate password validation into their applications or simply understand how password strength algorithms work under the hood. 🔧 Key Features
 
